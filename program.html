@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program / Seçki &amp; Arşiv — Nartugan Film Festivali</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">NARTUGAN</a>
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="index.html" data-i18n="navHome">Ana Sayfa</a>
+        <a href="program.html" class="active" data-i18n="navProgram">Program / Seçki</a>
+        <a href="gala.html" data-i18n="navGala">21 Aralık &amp; Gala</a>
+        <a href="basvuru.html" data-i18n="navApply">Başvuru</a>
+        <a href="hakkimizda.html" data-i18n="navAbout">Hakkımızda</a>
+        <a href="iletisim.html" data-i18n="navContact">İletişim</a>
+      </nav>
+      <div class="lang-switch">
+        <button type="button" class="lang-btn active" data-lang-btn="tr">TR</button>
+        <button type="button" class="lang-btn" data-lang-btn="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="section-title" style="font-size: 2rem; margin-bottom: 8px;" data-i18n="programTitle">
+        Program / Seçki &amp; Arşiv
+      </h1>
+      <p style="color: var(--text-muted); margin-bottom: 24px;" data-i18n="programSubtitle">
+        Yerli (Türk Dünyası) ve Uluslararası kategoriler ile 2021–2025 arşivi.
+      </p>
+
+      <!-- Ana Sekmeler: Güncel Seçki / 2021-2025 Arşiv -->
+      <div class="filter-bar" role="tablist" aria-label="Program ve Arşiv Sekmeleri">
+        <button type="button" class="filter-btn active" data-program-tab="selection" data-i18n="tabCurrentSelection">
+          Güncel Seçki
+        </button>
+        <button type="button" class="filter-btn" data-program-tab="archive" data-i18n="tabArchive">
+          Geçmiş Yıllar Arşivi (2021–2025)
+        </button>
+      </div>
+
+      <!-- Güncel Seçki Paneli -->
+      <section data-program-panel="selection">
+        <div class="filter-bar" aria-label="Ana Kategori Filtresi">
+          <button type="button" class="filter-btn active" data-filter-group="all" data-i18n="allGroups">
+            Tüm Kategoriler
+          </button>
+          <button type="button" class="filter-btn" data-filter-group="yerli">
+            Yerli (Türk Dünyası) / Turkic World
+          </button>
+          <button type="button" class="filter-btn" data-filter-group="uluslararasi">
+            Uluslararası / International
+          </button>
+        </div>
+
+        <div class="filter-bar" aria-label="Alt Tür Filtresi">
+          <button type="button" class="filter-btn active" data-filter-category="all" data-i18n="allCategories">
+            Tüm Türler
+          </button>
+          <button type="button" class="filter-btn" data-filter-category="uzun-film">
+            Uzun Film / Feature
+          </button>
+          <button type="button" class="filter-btn" data-filter-category="kisa-film">
+            Kısa Film / Short
+          </button>
+          <button type="button" class="filter-btn" data-filter-category="uzun-belgesel">
+            Uzun Belgesel / Feature Doc
+          </button>
+          <button type="button" class="filter-btn" data-filter-category="kisa-belgesel">
+            Kısa Belgesel / Short Doc
+          </button>
+        </div>
+
+        <div id="program-films" class="grid-3"></div>
+      </section>
+
+      <!-- 2021–2025 Arşiv Paneli -->
+      <section data-program-panel="archive" style="display: none;">
+        <div class="filter-bar" aria-label="Arşiv Yıl Butonları">
+          <button type="button" class="filter-btn" data-archive-year="2021">2021</button>
+          <button type="button" class="filter-btn" data-archive-year="2022">2022</button>
+          <button type="button" class="filter-btn" data-archive-year="2023">2023</button>
+          <button type="button" class="filter-btn" data-archive-year="2024">2024</button>
+          <button type="button" class="filter-btn active" data-archive-year="2025">2025</button>
+        </div>
+
+        <div id="archive-content"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerRights">Nartugan Film Festivali · Tüm hakları saklıdır.</span>
+      <a href="https://filmfreeway.com/" target="_blank" rel="noopener noreferrer">FilmFreeway</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
