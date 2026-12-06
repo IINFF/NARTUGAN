@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nartugan Film Festivali</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">NARTUGAN</a>
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="index.html" class="active" data-i18n="navHome">Ana Sayfa</a>
+        <a href="program.html" data-i18n="navProgram">Program / Seçki</a>
+        <a href="gala.html" data-i18n="navGala">21 Aralık &amp; Gala</a>
+        <a href="basvuru.html" data-i18n="navApply">Başvuru</a>
+        <a href="hakkimizda.html" data-i18n="navAbout">Hakkımızda</a>
+        <a href="iletisim.html" data-i18n="navContact">İletişim</a>
+      </nav>
+      <div class="lang-switch">
+        <button type="button" class="lang-btn active" data-lang-btn="tr">TR</button>
+        <button type="button" class="lang-btn" data-lang-btn="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="badge" data-i18n="heroBadge">21 Aralık Gün Dönümü</span>
+        <h1 data-i18n="heroTitle">Nartugan Film Festivali</h1>
+        <p class="lead" data-i18n="heroSubtitle">
+          Her yıl 21 Aralık gün dönümünde; bir haftalık film gösterimi ve bir gala gecesi.
+        </p>
+        <p class="note" data-i18n="heroNote">
+          Bilet satışı yok · Para ödülü yok · Yığılmayı önleyen $1 sembolik başvuru ücreti
+        </p>
+        <div class="hero-actions">
+          <a href="program.html" class="btn btn-primary" data-i18n="btnProgram">Programı ve Seçkiyi Gör</a>
+          <a href="https://filmfreeway.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="btnApplyFilmFreeway">
+            FilmFreeway Üzerinden Başvur ($1)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="sectionStructureTitle">Festival Yapısı</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3 data-i18n="cardWeekTitle">Bir Hafta Film Gösterimi</h3>
+            <p data-i18n="cardWeekDesc">
+              21 Aralık gün dönümü ekseninde Yerli (Türk Dünyası) ve Uluslararası seçkiden uzun film, kısa film, uzun belgesel ve kısa belgesel gösterimleri.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="cardGalaTitle">Bir Gala Gecesi</h3>
+            <p data-i18n="cardGalaDesc">
+              Gün dönümünün anlamıyla buluşan özel gala gecesi; bilet satışı ve maddi ödül kaygısı olmadan sinemanın bir araya gelişi.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="cardApplyTitle">$1 Sembolik Başvuru</h3>
+            <p data-i18n="cardApplyDesc">
+              Başvurular FilmFreeway üzerinden alınır. Sembolik $1 ücret yalnızca yüksek hacimli yığılmaları önlemek içindir.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <h2 class="section-title" data-i18n="sectionFeaturedTitle">Güncel Seçki Öne Çıkanlar</h2>
+        <div id="featured-films" class="grid-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerRights">Nartugan Film Festivali · Tüm hakları saklıdır.</span>
+      <a href="https://filmfreeway.com/" target="_blank" rel="noopener noreferrer">FilmFreeway</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
